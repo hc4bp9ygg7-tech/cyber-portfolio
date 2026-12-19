@@ -21,7 +21,7 @@ University starts in February, but I'm not waiting for it. I've put together a f
 - TryHackMe's Pre Security labs
 - Google's Cybersecurity for Beginners
 
-Next step: a home lab and my first certification, once I have the hardware to run it on. The full list of resources I'm using lives at https://getuprep.com/free/cybersecurity
+Next step: a home lab and my first certification, once I have the hardware to run it on.
 
 ## What support makes real
 
