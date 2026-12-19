@@ -25,4 +25,4 @@ Next step: a home lab and my first certification, once I have the hardware to ru
 
 ## What support makes real
 
-The drive is already there. What money buys is runway: a laptop that can run a proper home lab, my first certification, and study hours that don't get eaten by extra shifts. Everything else I'm building myself.
+The drive is already there. What I actually need is a laptop that can run a proper home lab, my first certification, and study hours that don't get eaten by extra shifts. Everything else I'm building myself.
